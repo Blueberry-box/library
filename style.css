@@ -1,0 +1,47 @@
+* {
+    border: 0px;
+    margin: 0px;
+    /* background-color: blue; */
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    height: 100vh;
+}
+
+
+.sidebar {
+    background-color: aqua;
+    grid-column: 1 / 2;
+    min-width: 250px;
+}
+
+main {
+    background-color: bisque;
+    grid-column:  2 / 3;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.entry {
+    width: 250px;
+    height: 125px;
+    background-color: white;
+    margin: 20px;
+    padding: 10px;
+    position: relative;
+}
+
+.entry h3,
+.entry h4 {
+    text-align: center;
+}
+
+.id {
+    font-size: 10px;
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    color: grey;
+}
