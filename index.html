@@ -8,20 +8,41 @@
 </head>
 <body>
     <div class="container">
-
         <div class="sidebar">
-
+            <form action="">
+                <fieldset>
+                    <legend class="formTitle">Submit book</legend>
+                    <div>
+                        <label for="title">Title?</label>
+                        <input type="text" name="title" id="title">
+                    </div>
+                    <div>
+                        <label for="author">Author?</label>
+                        <input type="text" name="author" id="author">
+                    </div>
+                    <div>
+                        <label for="pageCount">Page count?</label>
+                        <input type="number" name="pageCount" id="pageCount">
+                    </div>
+                    <div>
+                        <legend>Have you read this book?</legend>
+                        <label>
+                            <input type="radio" name="isRead" value="yes">Yes
+                        </label>
+                        <label>
+                            <input type="radio" name="isRead" value="no">No
+                        </label>
+                    </div>
+                    <div>
+                        <button class="submit">Submit?</button>
+                    </div>
+                </fieldset>
+            </form>
         </div>
-        
-
-
         <main>
-            
         </main>
-
     </div>
     <script src="script.js">
-        
     </script>
 </body>
 </html>

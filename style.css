@@ -1,7 +1,6 @@
 * {
     border: 0px;
     margin: 0px;
-    /* background-color: blue; */
 }
 
 .container {
@@ -10,27 +9,31 @@
     height: 100vh;
 }
 
-
 .sidebar {
-    background-color: aqua;
+    background-color: rgb(209, 211, 211);
+    background: linear-gradient(#aaa8a8, #4b4c54);
     grid-column: 1 / 2;
-    min-width: 250px;
+    min-width: 300px;
 }
 
 main {
-    background-color: bisque;
+    background-color: rgb(0, 0, 0);
+    background: linear-gradient(#3e3c3c, #0a0a0b);
     grid-column:  2 / 3;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
+    grid-auto-rows: 200px;
 }
 
 .entry {
-    width: 250px;
+    min-width: 250px;
     height: 125px;
     background-color: white;
     margin: 20px;
     padding: 10px;
     position: relative;
+    box-shadow: -5px 0px rgb(168, 20, 131);
+    border-radius: 5px;
 }
 
 .entry h3,
@@ -44,4 +47,89 @@ main {
     bottom: 5px;
     right: 5px;
     color: grey;
+}
+
+label {
+    display: block;
+}
+
+input[type="text"],
+input[tyoe="number"] {
+    box-shadow: inset 1px 1px 3px #cccccc;
+    border-radius: 5px;
+}
+
+form {
+    padding: 5px;
+}
+
+form div {
+    margin: 13px;
+}
+
+.formTitle {
+    margin-left: 13px;
+    font-weight: bold;
+}
+
+fieldset {
+    margin: 30px;
+}
+
+button {
+    display: block;
+    font-family: inherit;
+    font-size: 100%;
+    margin: 0;
+    box-sizing: border-box;
+    padding: 5px;
+    height: 30px;
+    width: 150px;
+    border-radius: 15px;
+    border: 1px solid black;
+}
+
+.removeCard {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    text-align: center;
+    font-size: 15px;
+    box-sizing: border-box;
+    padding: 0px;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-color: rgb(238, 150, 150);
+}
+
+.isRead {
+    display: inline;
+}
+
+.toggle {
+    display: inline;
+    text-align: center;
+    font-size: 15px;
+    margin: 5px;
+    padding: 0px;
+    height: 20px;
+    width: 50px;
+    background-color: rgb(225, 221, 243);
+}
+
+.removeCard:hover {
+    background-color: rgb(237, 115, 115);
+}
+
+.removeCard:active {
+    border: 2px solid black;
+}
+
+.submit:hover {
+    background-color: #cbcbcf;
+}
+
+.submit:active {
+    border: 2px solid black;
 }
