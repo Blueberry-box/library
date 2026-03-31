@@ -1,13 +1,17 @@
 const myLibrary = [];
 
-function MakeBook(title, author, pageCount, isRead) {
-    this.title = title;
-    this.author = author;
-    this.pageCount = pageCount;
-    this.isRead = isRead;
-    this.id = self.crypto.randomUUID();
-    this.dateAdded = new Date();
-    this.toggle = function() {
+class MakeBook {
+    id = self.crypto.randomUUID();
+    dateAdded = new Date();
+
+    constructor (title, author, pageCount, isRead) {
+        this.title = title;
+        this.author = author;
+        this.pageCount = pageCount;
+        this.isRead = isRead;
+    }
+
+    toggle() {
         this.isRead = !this.isRead;
     }
 }
